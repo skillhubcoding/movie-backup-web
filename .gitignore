@@ -21,6 +21,8 @@ coverage/
 # Environment variables and local configuration
 .env
 .env.*
+*.env
+.envrc
 !.env.example
 *.local
 
